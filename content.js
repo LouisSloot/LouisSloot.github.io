@@ -84,8 +84,8 @@ into the wondrous world that is Computer Science. Today, my life is still define
       title: "Selfstat",
       date: "July 2025 – present",
       note: "Demo coming soon",
-      desc: "Selfstat automates stat-tracking for all basketball games--not just the NBA. A user \
-uploads amateur footage of a basketball game, and it will generate the \
+      desc: "Selfstat automates stat-tracking for casual basketball games, where the unstructured footage looks nothing like an NBA film. A user \
+uploads their recording, and it will generate the \
 corresponding box score for each player.",
     },
     {
