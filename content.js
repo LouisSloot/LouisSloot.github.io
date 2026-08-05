@@ -64,7 +64,7 @@ window.SITE_CONTENT = {
 Carnegie Mellon University, majoring in \
 Artificial Intelligence. I'm passionate about all things AI safety. I'd love to talk with you about that.",
 
-      'I hail from St. Paul, MN. Growing up, I spanned the gap between arts and academics as best I could. From \
+      'I\'m from St. Paul, MN. Growing up, I spanned the gap between arts and academics as best I could. From \
 grades 1&ndash;11, I was a competitive dancer at a local studio \
 <a href="dance.html">(what?! dance?!)</a>, and I took my senior year to pursue \
 more professional performance opportunities in the local arts scene. In \
