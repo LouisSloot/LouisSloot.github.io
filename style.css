@@ -172,6 +172,7 @@ a:focus-visible, [tabindex="-1"]:focus-visible {
 }
 .work-body > p:not(.work-context) { max-width: 51ch; }
 .work-context { color: var(--muted); font-size: .85rem; margin-block: 6px 12px; }
+.work-venue { color: var(--accent); }
 .authors { font-size: .9rem; margin-bottom: 7px; }
 .work-links { display: flex; gap: 18px; flex-wrap: wrap; margin-top: 3px; }
 .work-links a { min-height: 44px; display: inline-flex; gap: .3em; align-items: center; }
