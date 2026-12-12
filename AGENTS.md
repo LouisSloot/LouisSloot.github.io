@@ -17,7 +17,7 @@ This is Louis Sloot’s personal site. The redesign should reflect his experienc
 
 - Louis will write the bio. The current two sentences in `index.html` are placeholder copy.
 - Timeline order is first year at CMU → bio/ML research in Wei Wu’s lab → second year at CMU → MLE @ Gray Swan → third year at CMU, in progress. The lab entry links to its research entry. “MLE @ Gray Swan” links to `https://grayswan.ai`.
-- The homepage uses a full-color portrait with a simple “Another one” shuffle. Use a random first photo and cycle through the collection before repeating. The original color portrait is the fallback until Louis adds more photos. Show the control when there are at least two.
+- The homepage uses a full-color rectangular portrait with a simple “Another one” shuffle. Use a random first photo and cycle through the collection before repeating. The original color portrait is the fallback until Louis adds more photos. Show the control when there are at least two.
 - Save the idea of clicking the portrait to flip it over and reveal a short note. Louis asked to defer this interaction.
 
 ## Research

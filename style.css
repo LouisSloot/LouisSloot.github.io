@@ -103,7 +103,6 @@ a:focus-visible, [tabindex="-1"]:focus-visible {
   width: 100%;
   height: auto;
   aspect-ratio: 1 / 1.08;
-  border-radius: 50%;
   object-fit: cover;
 }
 .portrait-shuffle {
