@@ -1,38 +1,113 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Research — Louis Sloot</title>
-    <link
-      rel="icon"
-      href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23326d27'/><text x='50' y='72' font-size='60' text-anchor='middle' fill='%23e8f5e9' font-family='Georgia,serif'>L</text></svg>"
-    />
-    <script>
-      /* Set the theme before first paint to avoid a flash. */
-      document.documentElement.setAttribute(
-        "data-theme",
-        localStorage.getItem("theme") ||
-          (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark")
-      );
-    </script>
-    <link rel="stylesheet" href="style.css" />
-    <script defer src="content.js"></script>
-    <script defer src="site.js"></script>
-  </head>
-  <body>
-    <div id="site-header"></div>
-    <main class="container">
-      <h1 class="page-title">Research</h1>
-      <div id="research-list"></div>
-      <noscript>
-        <p>
-          This site's text is rendered with a little JavaScript — please enable it.
-          <a href="index.html">Home</a> · <a href="projects.html">Projects</a> ·
-          <a href="blog.html">Blog</a>
-        </p>
-      </noscript>
+<html lang="en" data-page="research">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Research and papers by Louis Sloot.">
+  <title>Research · Louis Sloot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="sheet">
+    <header class="header">
+      <nav aria-label="Site navigation">
+        <a href="index.html">Home</a>
+        <a href="research.html" aria-current="page">Research</a>
+        <a href="dance.html">Dance</a>
+      </nav>
+      <a href="mailto:lsloot@andrew.cmu.edu">Email <span aria-hidden="true">↗</span></a>
+    </header>
+    <main id="main" tabindex="-1">
+      <h1 class="page-heading">Research</h1>
+      <div class="archive">
+        <section class="research-year" aria-labelledby="year-2026">
+          <h2 class="work-date" id="year-2026">2026</h2>
+          <div class="year-works">
+            <article class="work">
+              <div class="work-body">
+                <h3>It’s Not Just What You Say: The Role of Implied Persona in Emergent Misalignment</h3>
+                <p class="work-context"><time datetime="2026-12">December 2026</time> · Course report</p>
+                <p class="authors">Louis Sloot and Tiffany Louie</p>
+                <p>Studying how the persona implied by fine-tuning data affects emergent misalignment.</p>
+                <div class="work-links">
+                  <a href="10_417_Final_Project_Final_Report.pdf">Paper <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <a class="work-visual paper" href="10_417_Final_Project_Final_Report.pdf" aria-label="Read It’s Not Just What You Say">
+                <img src="visuals/papers/implied-persona.webp" alt="First page of It’s Not Just What You Say" width="742" height="960" decoding="async">
+              </a>
+            </article>
+            <article class="work">
+              <div class="work-body">
+                <h3>Out of Trace, Out of Mind: Off-Topic CoT Does Not Aid Reasoning</h3>
+                <p class="work-context"><time datetime="2026-12">December 2026</time> · Course proposal</p>
+                <p class="authors">Sean Lim, Louis Sloot, and Joshua Yang</p>
+                <p>Testing whether writing an off-topic chain of thought improves reasoning performance.</p>
+                <div class="work-links">
+                  <a href="11_711_Final_Project_Proposal.pdf">Paper <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <a class="work-visual paper" href="11_711_Final_Project_Proposal.pdf" aria-label="Read Out of Trace, Out of Mind">
+                <img src="visuals/papers/off-topic-cot.webp" alt="First page of Out of Trace, Out of Mind" width="679" height="960" loading="lazy" decoding="async">
+              </a>
+            </article>
+            <article class="work">
+              <div class="work-body">
+                <h3>ZeroDayBench</h3>
+                <p class="work-context"><time datetime="2026-03">March 2026</time> · SPAR · ICLR Agents in the Wild workshop</p>
+                <p>Evaluating language model agents’ ability to identify and patch previously unseen software vulnerabilities.</p>
+                <div class="work-links">
+                  <a href="https://arxiv.org/pdf/2603.02297">Paper <span aria-hidden="true">↗</span></a>
+                  <a href="https://drive.google.com/file/d/1leUXPjdRgSE_Jlm0v84WXXo1dvDAgaHc/view">Poster <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <a class="work-visual paper" href="https://arxiv.org/pdf/2603.02297" aria-label="Read ZeroDayBench">
+                <img src="visuals/papers/zerodaybench.webp" alt="First page of the ZeroDayBench paper" width="742" height="960" loading="lazy" decoding="async">
+              </a>
+            </article>
+          </div>
+        </section>
+        <section class="research-year" aria-labelledby="year-2025">
+          <h2 class="work-date" id="year-2025">2025</h2>
+          <div class="year-works">
+            <article class="work" id="bio-ml" tabindex="-1">
+              <div class="work-body">
+                <h3>Rare cell types in single-cell data</h3>
+                <p class="work-context">Wei Wu’s lab · Carnegie Mellon</p>
+                <p>Using unsupervised learning to identify rare cell populations.</p>
+              </div>
+              <div class="work-visual">
+                <img src="visuals/bio_research.png" alt="A UMAP plot showing clusters of cell types" width="3600" height="3000" loading="lazy" decoding="async">
+              </div>
+            </article>
+          </div>
+        </section>
+        <section class="research-year" aria-labelledby="year-2024">
+          <h2 class="work-date" id="year-2024">2024</h2>
+          <div class="year-works">
+            <article class="work">
+              <div class="work-body">
+                <h3>Sparsity and efficiency in image models</h3>
+                <p class="work-context">OurCS at Carnegie Mellon</p>
+                <p>Exploring how pruning a convolutional network affects performance and efficiency.</p>
+                <div class="work-links">
+                  <a href="https://drive.google.com/file/d/1T5I0tRfMZhX7XGRcPNW2eHNPkiZpEqg0/view">Poster <span aria-hidden="true">↗</span></a>
+                </div>
+              </div>
+              <a class="work-visual" href="https://drive.google.com/file/d/1T5I0tRfMZhX7XGRcPNW2eHNPkiZpEqg0/view" aria-label="View the OurCS poster">
+                <img src="visuals/OurCS_24.png" alt="OurCS research poster" width="2016" height="1584" loading="lazy" decoding="async">
+              </a>
+            </article>
+          </div>
+        </section>
+      </div>
     </main>
-    <div id="site-footer"></div>
-  </body>
+    <footer class="footer">
+      <a href="https://drive.google.com/file/d/1vEYcECdl1wo1-BuhM1AByEO_yYLtIXNS/view">Résumé <span aria-hidden="true">↗</span></a>
+      <a href="https://github.com/LouisSloot">GitHub <span aria-hidden="true">↗</span></a>
+      <a href="https://www.linkedin.com/in/louis-sloot-26bb60324">LinkedIn <span aria-hidden="true">↗</span></a>
+    </footer>
+  </div>
+</body>
 </html>
