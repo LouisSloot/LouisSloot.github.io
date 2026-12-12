@@ -11,6 +11,7 @@ This is Louis Sloot’s personal site. The redesign should reflect his experienc
 - Louis chose the third prototype, Foldout. Keep its print-poster feel, oversized red display type, paper background, and curved experience line. The two earlier concepts were set aside.
 - Keep the copy plain and spare. Louis specifically disliked promotional taglines, extra cards, and a featured paper on the homepage.
 - Keep all three pages mobile-friendly. The experience line runs left to right on desktop and top to bottom on phones.
+- Links open in new tabs by default. The keyboard skip link stays in the current tab so it can move focus to the main content.
 
 ## Homepage
 
@@ -22,7 +23,7 @@ This is Louis Sloot’s personal site. The redesign should reflect his experienc
 
 - Keep the reverse-chronological index grouped by year so new work can be added easily.
 - Each paper entry has an image of its actual first page. Both the image and the paper text link open the full PDF. Entries with a figure or poster can use those where appropriate.
-- The December 2026 papers are the local PDFs `10_417_Final_Project_Final_Report.pdf` and `11_711_Final_Project_Proposal.pdf`. Both are unpublished elsewhere. ZeroDayBench links to its arXiv PDF. First-page images are in `visuals/papers/`.
+- The December 2026 papers are the local PDFs `10_417_Final_Project_Final_Report.pdf` and `11_711_Final_Project_Proposal.pdf`. Both are labeled “Course projects” and are unpublished elsewhere. ZeroDayBench links to its arXiv PDF. First-page images are in `visuals/papers/`.
 
 ## Dance
 
