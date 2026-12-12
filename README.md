@@ -5,6 +5,7 @@ Personal site built with HTML and CSS. GitHub Pages serves it directly, with no 
 ## Edit the site
 
 - [Homepage](index.html) contains the bio and experience timeline. [site.js](site.js) draws the line between the timeline stops. The labels and links are in the HTML.
+- Add more portrait photos to the `more-portraits` template in [index.html](index.html) as `img` elements with descriptive alt text. The “Another one” button appears once there are two photos to shuffle.
 - [Research](research.html) groups work by year. To add a paper, copy a paper entry into the appropriate year, update its details, and point both the text link and thumbnail at the full PDF. Keep first-page images in [visuals/papers](visuals/papers). When adding a year, use a unique heading ID and the same ID in the section’s `aria-labelledby`.
 - [Dance](dance.html) has space for a featured clip and two smaller clips. Replace each clip placeholder with a video and caption, and remove `aria-hidden` from any slot you fill.
 - [Style](style.css) is shared across all three pages. Barlow Condensed is bundled as a fallback for DIN Condensed. See its [license](fonts/OFL.txt).

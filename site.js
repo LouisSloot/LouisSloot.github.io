@@ -47,3 +47,52 @@ if ("ResizeObserver" in window) {
 }
 window.addEventListener("resize", drawRoute);
 drawRoute();
+
+const portrait = document.querySelector("#portrait-photo");
+const shuffle = document.querySelector(".portrait-shuffle");
+const portraitStatus = document.querySelector("#portrait-status");
+const morePortraits = document.querySelector("#more-portraits");
+const portraits = [portrait, ...morePortraits.content.querySelectorAll("img")].map((photo) => ({
+  src: photo.getAttribute("src"),
+  alt: photo.alt,
+}));
+let remainingPortraits = [...portraits];
+let currentPortrait;
+
+async function showAnotherPortrait(announce) {
+  if (shuffle.getAttribute("aria-disabled") === "true") return;
+  shuffle.setAttribute("aria-disabled", "true");
+  if (!remainingPortraits.length) {
+    remainingPortraits = [...portraits];
+  }
+
+  const choices = remainingPortraits.filter((photo) => photo !== currentPortrait);
+  while (choices.length) {
+    const index = Math.floor(Math.random() * choices.length);
+    const [photo] = choices.splice(index, 1);
+    remainingPortraits.splice(remainingPortraits.indexOf(photo), 1);
+    const preview = new Image();
+    preview.src = photo.src;
+
+    try {
+      await preview.decode();
+    } catch {
+      portraits.splice(portraits.indexOf(photo), 1);
+      continue;
+    }
+
+    portrait.src = preview.src;
+    portrait.alt = photo.alt;
+    currentPortrait = photo;
+    if (announce) portraitStatus.textContent = photo.alt;
+    break;
+  }
+
+  shuffle.hidden = portraits.length < 2;
+  shuffle.removeAttribute("aria-disabled");
+}
+
+if (portraits.length > 1) {
+  shuffle.addEventListener("click", () => showAnotherPortrait(true));
+  showAnotherPortrait(false);
+}
