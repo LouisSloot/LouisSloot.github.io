@@ -37,7 +37,7 @@ function placeCard(card, index, count) {
   card.style.setProperty("--phone-y", `${11 + phoneRow * (78 / Math.max(1, Math.ceil(count / 4) - 1)) + jitter(5)}%`);
   card.style.setProperty("--phone-width", `${28 + jitter(9)}%`);
   card.style.setProperty("--angle", `${angle}deg`);
-  card.style.zIndex = Math.floor(Math.random() * count);
+  card.style.setProperty("--stack-order", Math.floor(Math.random() * count));
 }
 
 async function prepareCards(selection) {
@@ -53,9 +53,12 @@ async function prepareCards(selection) {
 
     const frame = document.createElement("div");
     frame.className = "collage-photo";
+    const print = document.createElement("div");
+    print.className = "collage-print";
     const aspect = image.naturalWidth > image.naturalHeight ? 1.13 : 0.88;
     frame.style.setProperty("--aspect", aspect);
-    frame.append(image);
+    print.append(image);
+    frame.append(print);
     return frame;
   }));
 
@@ -84,6 +87,7 @@ async function animateCards(cards, gathering) {
 async function scatter(initial = false) {
   if (shuffleButton.getAttribute("aria-disabled") === "true") return;
   shuffleButton.setAttribute("aria-disabled", "true");
+  table.classList.add("collage-shuffling");
 
   try {
     const selection = nextPhotos();
@@ -101,6 +105,7 @@ async function scatter(initial = false) {
     if (animated) await animateCards(cards, false);
     if (!initial) collageStatus.textContent = `Shuffled ${cards.length} dance photos.`;
   } finally {
+    table.classList.remove("collage-shuffling");
     shuffleButton.removeAttribute("aria-disabled");
   }
 }

@@ -34,6 +34,7 @@ This is Louis Sloot’s personal site. The redesign should reflect his experienc
 - The collage should feel campy and cute, like Polaroids scattered on a table. Use loose placement, overlap, and varied angles. Show about 20–30 photos from the album at a time.
 - Give the outer prints breathing room to limit clipping. Keep the collage borderless.
 - Add a “Shuffle photos” button. Gather the current prints into the center, swap the selection, then scatter the new prints. Respect reduced-motion preferences.
+- On devices with a mouse or trackpad, hovering a print lifts it above the pile, straightens it, and enlarges it by 25% in place. Moving away restores its original size, angle, and layer.
 - Show “Clips coming soon” with a curved red arrow and a handwritten “That’s me!” note pointing to the video card. Louis wants to hold back the supplied “42 Nagasaki” clip for now.
 - Publish the web-sized album photos. Keep the original exports and the deferred clip local.
 
