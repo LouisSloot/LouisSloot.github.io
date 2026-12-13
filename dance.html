@@ -6,6 +6,7 @@
   <meta name="description" content="Dance and performance by Louis Sloot.">
   <title>Dance · Louis Sloot</title>
   <link rel="stylesheet" href="style.css">
+  <script defer src="dance.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -22,19 +23,88 @@
       <section id="dance" aria-labelledby="dance-title">
         <div class="dance-heading">
           <h1 class="page-heading" id="dance-title">Dance</h1>
-          <p>I grew up dancing in St. Paul, from studio competitions to local performances.</p>
+          <button class="shuffle-button" id="shuffle-dance" type="button" hidden>
+            Shuffle photos <span aria-hidden="true">↻</span>
+          </button>
         </div>
-        <div class="performances">
-          <figure class="performance">
-            <div class="clip"><p>Performance clips coming soon.</p></div>
-          </figure>
-          <figure class="performance" aria-hidden="true">
-            <div class="clip"></div>
-          </figure>
-          <figure class="performance" aria-hidden="true">
-            <div class="clip"></div>
-          </figure>
+        <div class="dance-collage" hidden>
+          <div class="collage-table" role="img" aria-label="Scattered prints from Louis’s dance photo album"></div>
+          <span class="visually-hidden" role="status" id="collage-status"></span>
         </div>
+        <template id="dance-photos">
+          <img src="visuals/dance/01.webp" alt="">
+          <img src="visuals/dance/02.webp" alt="">
+          <img src="visuals/dance/03.webp" alt="">
+          <img src="visuals/dance/04.webp" alt="">
+          <img src="visuals/dance/05.webp" alt="">
+          <img src="visuals/dance/06.webp" alt="">
+          <img src="visuals/dance/07.webp" alt="">
+          <img src="visuals/dance/08.webp" alt="">
+          <img src="visuals/dance/09.webp" alt="">
+          <img src="visuals/dance/10.webp" alt="">
+          <img src="visuals/dance/11.webp" alt="">
+          <img src="visuals/dance/12.webp" alt="">
+          <img src="visuals/dance/13.webp" alt="">
+          <img src="visuals/dance/14.webp" alt="">
+          <img src="visuals/dance/15.webp" alt="">
+          <img src="visuals/dance/16.webp" alt="">
+          <img src="visuals/dance/17.webp" alt="">
+          <img src="visuals/dance/18.webp" alt="">
+          <img src="visuals/dance/19.webp" alt="">
+          <img src="visuals/dance/20.webp" alt="">
+          <img src="visuals/dance/21.webp" alt="">
+          <img src="visuals/dance/22.webp" alt="">
+          <img src="visuals/dance/23.webp" alt="">
+          <img src="visuals/dance/24.webp" alt="">
+          <img src="visuals/dance/25.webp" alt="">
+          <img src="visuals/dance/26.webp" alt="">
+          <img src="visuals/dance/27.webp" alt="">
+          <img src="visuals/dance/28.webp" alt="">
+          <img src="visuals/dance/29.webp" alt="">
+          <img src="visuals/dance/30.webp" alt="">
+          <img src="visuals/dance/31.webp" alt="">
+          <img src="visuals/dance/32.webp" alt="">
+          <img src="visuals/dance/33.webp" alt="">
+          <img src="visuals/dance/34.webp" alt="">
+          <img src="visuals/dance/35.webp" alt="">
+          <img src="visuals/dance/36.webp" alt="">
+          <img src="visuals/dance/37.webp" alt="">
+          <img src="visuals/dance/38.webp" alt="">
+          <img src="visuals/dance/39.webp" alt="">
+          <img src="visuals/dance/40.webp" alt="">
+          <img src="visuals/dance/41.webp" alt="">
+          <img src="visuals/dance/42.webp" alt="">
+          <img src="visuals/dance/43.webp" alt="">
+          <img src="visuals/dance/44.webp" alt="">
+          <img src="visuals/dance/45.webp" alt="">
+          <img src="visuals/dance/46.webp" alt="">
+          <img src="visuals/dance/47.webp" alt="">
+          <img src="visuals/dance/48.webp" alt="">
+          <img src="visuals/dance/49.webp" alt="">
+          <img src="visuals/dance/50.webp" alt="">
+          <img src="visuals/dance/51.webp" alt="">
+          <img src="visuals/dance/52.webp" alt="">
+          <img src="visuals/dance/53.webp" alt="">
+          <img src="visuals/dance/54.webp" alt="">
+          <img src="visuals/dance/55.webp" alt="">
+          <img src="visuals/dance/56.webp" alt="">
+          <img src="visuals/dance/57.webp" alt="">
+          <img src="visuals/dance/58.webp" alt="">
+        </template>
+        <section class="performances" aria-label="Dance performances">
+          <div class="performance-feature">
+            <div class="performance-note" aria-hidden="true">
+              That’s me!
+              <svg class="performance-arrow" viewBox="0 0 84 32" fill="none" focusable="false">
+                <path d="M4 20c23 12 53 8 74-12L65 9l13-1-2 13"
+                  stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </div>
+            <div class="performance-placeholder">
+              <p>Clips coming soon.</p>
+            </div>
+          </div>
+        </section>
       </section>
     </main>
     <footer class="footer">

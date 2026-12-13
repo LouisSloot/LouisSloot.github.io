@@ -1,1 +1,8 @@
 .DS_Store
+
+# Local Photos exports and the deferred dance clip
+/dance photos/
+/non-dance photos/
+/dance videos/
+/visuals/dance/42-nagasaki.mp4
+/visuals/dance/42-nagasaki-poster.webp

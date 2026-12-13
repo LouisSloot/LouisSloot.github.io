@@ -15,9 +15,10 @@ This is Louis Sloot’s personal site. The redesign should reflect his experienc
 
 ## Homepage
 
-- Louis will write the bio. The current two sentences in `index.html` are placeholder copy.
+- Louis owns the bio copy in `index.html`. Place the short bio beneath the name on the left, and give the portrait its own half on desktop. Caption the portrait “Me and my people!”
+- On desktop, balance the visible space between the header rule and the name with the space between the bio and the Experience rule.
 - Timeline order is first year at CMU → bio/ML research in Wei Wu’s lab → second year at CMU → MLE @ Gray Swan → third year at CMU, in progress. The lab entry links to its research entry. “MLE @ Gray Swan” links to `https://grayswan.ai`.
-- The homepage uses a full-color rectangular portrait with a simple “Another one” shuffle. Use a random first photo and cycle through the collection before repeating. The original color portrait is the fallback until Louis adds more photos. Show the control when there are at least two.
+- The homepage uses full-color rectangular portraits from the “Website Non-dance” Photos album. Keep each photo’s original proportions and give it a tilted Polaroid frame. “Another one” animates the exchange of prints and respects reduced motion. Start with a random photo and cycle through the collection before repeating. Show the control when there are at least two photos.
 - Save the idea of clicking the portrait to flip it over and reveal a short note. Louis asked to defer this interaction.
 
 ## Research
@@ -28,9 +29,13 @@ This is Louis Sloot’s personal site. The redesign should reflect his experienc
 
 ## Dance
 
-- Keep the page in light mode. The current layout has space for one featured performance clip and two smaller clips. Louis wants to add a few clips he can share.
-- Once Louis supplies the photos, the main visual should be a large, campy, cute collage of dance photos and photos with dance friends. Think Polaroids scattered on a table, with loose placement and overlap. Louis is considering either a backdrop or a large composition near the top. The placement is still open.
-- The photos are pending. Wait for his uploads before building the collage.
+- Keep the page in light mode. Put the collage from the “Website Dance” Photos album at the top, followed by the performance section. Keep the collage short enough to fit on the opening screen when practical.
+- Put the collage directly below the Dance heading. Louis asked to defer the Dance bio.
+- The collage should feel campy and cute, like Polaroids scattered on a table. Use loose placement, overlap, and varied angles. Show about 20–30 photos from the album at a time.
+- Give the outer prints breathing room to limit clipping. Keep the collage borderless.
+- Add a “Shuffle photos” button. Gather the current prints into the center, swap the selection, then scatter the new prints. Respect reduced-motion preferences.
+- Show “Clips coming soon” with a curved red arrow and a handwritten “That’s me!” note pointing to the video card. Louis wants to hold back the supplied “42 Nagasaki” clip for now.
+- Publish the web-sized album photos. Keep the original exports and the deferred clip local.
 
 ## Repository
 

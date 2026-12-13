@@ -1,80 +1,352 @@
 <!doctype html>
 <html lang="en" data-page="home">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Louis Sloot studies artificial intelligence at Carnegie Mellon and works on AI safety.">
-  <title>Louis Sloot</title>
-  <link rel="stylesheet" href="style.css">
-  <script defer src="site.js"></script>
-</head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <div class="sheet">
-    <header class="header">
-      <nav aria-label="Site navigation">
-        <a href="index.html" aria-current="page">Home</a>
-        <a href="research.html">Research</a>
-        <a href="dance.html">Dance</a>
-      </nav>
-      <a href="mailto:lsloot@andrew.cmu.edu">Email <span aria-hidden="true">↗</span></a>
-    </header>
-    <main id="main" tabindex="-1">
-      <section id="home" aria-labelledby="name">
-        <div class="home-intro">
-          <h1 class="wordmark" id="name"><span>Louis</span> <span>Sloot</span></h1>
-          <div class="about">
-            <figure class="portrait">
-              <img id="portrait-photo" src="visuals/Cropped_Sr_Pic.jpg" alt="Louis sitting on a rock outdoors" width="1758" height="1943">
-              <button class="portrait-shuffle" type="button" hidden>Another one <span aria-hidden="true">↻</span></button>
-              <span class="visually-hidden" role="status" id="portrait-status"></span>
-            </figure>
-            <template id="more-portraits">
-              <!-- Add more portrait images here with descriptive alt text. -->
-            </template>
-            <p>I’m at Carnegie Mellon. I work on AI safety.</p>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Louis Sloot studies artificial intelligence at Carnegie Mellon and works on AI safety."
+    />
+    <title>Louis Sloot</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="sheet">
+      <header class="header">
+        <nav aria-label="Site navigation">
+          <a href="index.html" aria-current="page">Home</a>
+          <a href="research.html">Research</a>
+          <a href="dance.html">Dance</a>
+        </nav>
+        <a href="mailto:lsloot@andrew.cmu.edu"
+          >Email <span aria-hidden="true">↗</span></a
+        >
+      </header>
+      <main id="main" tabindex="-1">
+        <section id="home" aria-labelledby="name">
+          <div class="home-intro">
+            <div class="about">
+              <h1 class="wordmark" id="name">
+                <span>Louis</span> <span>Sloot</span>
+              </h1>
+              <p>
+                I’m at Carnegie Mellon. I work on AI safety. I love dance, and I
+                love people.
+              </p>
+            </div>
+            <div class="portrait-section">
+              <figure class="portrait">
+                <div class="portrait-stage">
+                  <div class="portrait-print">
+                    <img
+                      id="portrait-photo"
+                      src="visuals/portraits/30.webp"
+                      alt="A smiling selfie on a tree-lined path"
+                      width="680"
+                      height="510"
+                    />
+                  </div>
+                </div>
+                <figcaption class="portrait-caption">
+                  <p>Me and my people!</p>
+                  <button
+                    class="portrait-shuffle shuffle-button"
+                    type="button"
+                    hidden
+                  >
+                    Another one <span aria-hidden="true">↻</span>
+                  </button>
+                  <span
+                    class="visually-hidden"
+                    role="status"
+                    id="portrait-status"
+                  ></span>
+                </figcaption>
+              </figure>
+              <template id="more-portraits">
+                <img
+                  src="visuals/portraits/01.webp"
+                  alt="Watching a brightly lit fountain at night"
+                />
+                <img
+                  src="visuals/portraits/02.webp"
+                  alt="Holding an armful of snacks"
+                />
+                <img
+                  src="visuals/portraits/03.webp"
+                  alt="Posing with a group in a gym"
+                />
+                <img
+                  src="visuals/portraits/04.webp"
+                  alt="A group portrait against a brick wall"
+                />
+                <img
+                  src="visuals/portraits/05.webp"
+                  alt="Friends posing together against a brick wall"
+                />
+                <img
+                  src="visuals/portraits/06.webp"
+                  alt="Two people dressed up against a teal wall"
+                />
+                <img
+                  src="visuals/portraits/07.webp"
+                  alt="Standing by a street sign at night"
+                />
+                <img
+                  src="visuals/portraits/08.webp"
+                  alt="A group in Halloween costumes"
+                />
+                <img
+                  src="visuals/portraits/09.webp"
+                  alt="A childhood photo in a theater seat"
+                />
+                <img
+                  src="visuals/portraits/10.webp"
+                  alt="Two people posing in front of a colorful artwork"
+                />
+                <img
+                  src="visuals/portraits/11.webp"
+                  alt="A playful pose in front of a colorful artwork"
+                />
+                <img
+                  src="visuals/portraits/12.webp"
+                  alt="A selfie near a fountain"
+                />
+                <img
+                  src="visuals/portraits/13.webp"
+                  alt="A group selfie by a Christmas tree"
+                />
+                <img
+                  src="visuals/portraits/14.webp"
+                  alt="Three people dressed up in front of a fireplace"
+                />
+                <img
+                  src="visuals/portraits/15.webp"
+                  alt="A selfie with a black cat"
+                />
+                <img
+                  src="visuals/portraits/16.webp"
+                  alt="Friends gathered in a living room"
+                />
+                <img
+                  src="visuals/portraits/17.webp"
+                  alt="At a roadside food stand"
+                />
+                <img
+                  src="visuals/portraits/18.webp"
+                  alt="Walking on a rooftop at sunset"
+                />
+                <img
+                  src="visuals/portraits/19.webp"
+                  alt="Two people cooking together"
+                />
+                <img
+                  src="visuals/portraits/20.webp"
+                  alt="Posing with a friend in an art gallery"
+                />
+                <img
+                  src="visuals/portraits/21.webp"
+                  alt="A close-up while eating a snack"
+                />
+                <img
+                  src="visuals/portraits/22.webp"
+                  alt="A group sitting around a restaurant table"
+                />
+                <img
+                  src="visuals/portraits/23.webp"
+                  alt="Two people posing outdoors among the trees"
+                />
+                <img
+                  src="visuals/portraits/24.webp"
+                  alt="Friends around a dining table"
+                />
+                <img
+                  src="visuals/portraits/25.webp"
+                  alt="A selfie beneath colorful lights"
+                />
+                <img
+                  src="visuals/portraits/26.webp"
+                  alt="Two people dressed up inside a church"
+                />
+                <img
+                  src="visuals/portraits/27.webp"
+                  alt="A selfie with friends sitting outside"
+                />
+                <img
+                  src="visuals/portraits/28.webp"
+                  alt="A group selfie outside a glass conservatory"
+                />
+                <img
+                  src="visuals/portraits/29.webp"
+                  alt="In a yard with a hose"
+                />
+                <img
+                  src="visuals/portraits/31.webp"
+                  alt="Standing by trees at night"
+                />
+                <img
+                  src="visuals/portraits/32.webp"
+                  alt="Presenting in front of a projected slide"
+                />
+                <img
+                  src="visuals/portraits/33.webp"
+                  alt="Two people in front of a lit Christmas tree"
+                />
+                <img
+                  src="visuals/portraits/34.webp"
+                  alt="A selfie with a friend at night"
+                />
+                <img
+                  src="visuals/portraits/35.webp"
+                  alt="Friends gathered around a board game"
+                />
+                <img
+                  src="visuals/portraits/36.webp"
+                  alt="A busy living room with an exercise bike"
+                />
+                <img
+                  src="visuals/portraits/37.webp"
+                  alt="Preparing food beside a stove"
+                />
+                <img
+                  src="visuals/portraits/38.webp"
+                  alt="A group selfie on a snowy day"
+                />
+                <img
+                  src="visuals/portraits/39.webp"
+                  alt="A selfie on a sunny campus lawn"
+                />
+                <img
+                  src="visuals/portraits/40.webp"
+                  alt="Two people sharing a meal at a restaurant"
+                />
+                <img
+                  src="visuals/portraits/41.webp"
+                  alt="Taking a mirror photo in a hallway"
+                />
+                <img
+                  src="visuals/portraits/42.webp"
+                  alt="Friends laughing around a board game"
+                />
+                <img
+                  src="visuals/portraits/43.webp"
+                  alt="Sitting with a friend in a crowded room"
+                />
+                <img
+                  src="visuals/portraits/44.webp"
+                  alt="A group sharing dinner around a table"
+                />
+                <img
+                  src="visuals/portraits/45.webp"
+                  alt="Two people in a field"
+                />
+                <img
+                  src="visuals/portraits/46.webp"
+                  alt="A selfie beside a wooded creek"
+                />
+                <img
+                  src="visuals/portraits/47.webp"
+                  alt="A selfie with a friend overlooking a city"
+                />
+                <img
+                  src="visuals/portraits/48.webp"
+                  alt="Two people sitting at an outdoor restaurant"
+                />
+                <img
+                  src="visuals/portraits/49.webp"
+                  alt="Three people sitting on a couch"
+                />
+                <img
+                  src="visuals/portraits/50.webp"
+                  alt="A selfie with a friend on a bright day"
+                />
+                <img
+                  src="visuals/portraits/51.webp"
+                  alt="A childhood photo on a baseball field"
+                />
+                <img
+                  src="visuals/portraits/52.webp"
+                  alt="A childhood photo with friends in a car"
+                />
+                <img
+                  src="visuals/portraits/53.webp"
+                  alt="Two people sitting in red chairs"
+                />
+                <img
+                  src="visuals/portraits/54.webp"
+                  alt="A selfie with a friend among the stands"
+                />
+                <img
+                  src="visuals/portraits/55.webp"
+                  alt="Standing in front of Louis Vuitton"
+                />
+                <img
+                  src="visuals/portraits/56.webp"
+                  alt="A selfie among clothes racks"
+                />
+                <img
+                  src="visuals/portraits/57.webp"
+                  alt="Friends posing in a hallway"
+                />
+              </template>
+            </div>
           </div>
-        </div>
 
-        <section class="experience" aria-labelledby="experience-title">
-          <h2 id="experience-title">Experience</h2>
-          <div class="map">
-            <canvas class="track" aria-hidden="true"></canvas>
-            <ol class="stops">
-              <li>
-                <span class="stop-marker" aria-hidden="true"></span>
-                <span>CMU</span>
-                <small>First year</small>
-              </li>
-              <li>
-                <span class="stop-marker" aria-hidden="true"></span>
-                <a href="research.html#bio-ml">Bio / ML research</a>
-                <small>Wei Wu’s lab</small>
-              </li>
-              <li>
-                <span class="stop-marker" aria-hidden="true"></span>
-                <span>CMU</span>
-                <small>Second year</small>
-              </li>
-              <li>
-                <span class="stop-marker" aria-hidden="true"></span>
-                <a href="https://grayswan.ai" target="_blank" rel="noopener">MLE @ Gray Swan</a>
-              </li>
-              <li aria-current="step">
-                <span class="stop-marker" aria-hidden="true"></span>
-                <span>CMU</span>
-                <small>Third year, in progress</small>
-              </li>
-            </ol>
-          </div>
+          <section class="experience" aria-labelledby="experience-title">
+            <h2 id="experience-title">Experience</h2>
+            <div class="map">
+              <canvas class="track" aria-hidden="true"></canvas>
+              <ol class="stops">
+                <li>
+                  <span class="stop-marker" aria-hidden="true"></span>
+                  <span>CMU</span>
+                  <small>First year</small>
+                </li>
+                <li>
+                  <span class="stop-marker" aria-hidden="true"></span>
+                  <a href="research.html#bio-ml">Bio / ML research</a>
+                  <small>Wei Wu’s lab</small>
+                </li>
+                <li>
+                  <span class="stop-marker" aria-hidden="true"></span>
+                  <span>CMU</span>
+                  <small>Second year</small>
+                </li>
+                <li>
+                  <span class="stop-marker" aria-hidden="true"></span>
+                  <a href="https://grayswan.ai" target="_blank" rel="noopener"
+                    >MLE @ Gray Swan</a
+                  >
+                </li>
+                <li aria-current="step">
+                  <span class="stop-marker" aria-hidden="true"></span>
+                  <span>CMU</span>
+                  <small>Third year, in progress</small>
+                </li>
+              </ol>
+            </div>
+          </section>
         </section>
-      </section>
-    </main>
-    <footer class="footer">
-      <a href="https://drive.google.com/file/d/1vEYcECdl1wo1-BuhM1AByEO_yYLtIXNS/view" target="_blank" rel="noopener">Résumé <span aria-hidden="true">↗</span></a>
-      <a href="https://github.com/LouisSloot" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-      <a href="https://www.linkedin.com/in/louis-sloot-26bb60324" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">↗</span></a>
-    </footer>
-  </div>
-</body>
+      </main>
+      <footer class="footer">
+        <a
+          href="https://drive.google.com/file/d/1vEYcECdl1wo1-BuhM1AByEO_yYLtIXNS/view"
+          target="_blank"
+          rel="noopener"
+          >Résumé <span aria-hidden="true">↗</span></a
+        >
+        <a href="https://github.com/LouisSloot" target="_blank" rel="noopener"
+          >GitHub <span aria-hidden="true">↗</span></a
+        >
+        <a
+          href="https://www.linkedin.com/in/louis-sloot-26bb60324"
+          target="_blank"
+          rel="noopener"
+          >LinkedIn <span aria-hidden="true">↗</span></a
+        >
+      </footer>
+    </div>
+  </body>
 </html>
