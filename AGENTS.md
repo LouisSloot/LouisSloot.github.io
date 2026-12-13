@@ -12,6 +12,7 @@ This is Louis Sloot’s personal site. The redesign should reflect his experienc
 - Keep the copy plain and spare. Louis specifically disliked promotional taglines, extra cards, and a featured paper on the homepage.
 - Keep all three pages mobile-friendly. The experience line runs left to right on desktop and top to bottom on phones.
 - Site navigation and section links stay in the current tab. External web links and paper PDFs open in new tabs. Email links use the visitor’s mail handler.
+- Link previews for all three pages use the red wordmark on the paper background in `visuals/link-preview.png`.
 
 ## Homepage
 
